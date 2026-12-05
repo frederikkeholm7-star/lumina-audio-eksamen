@@ -156,14 +156,21 @@ footer p {
   text-transform: uppercase;
   color: var(--color-stone-700);
 }
-/* ========================================
-   HEADER
-   Logo, brandnavn og navigation
-   ======================================== */
+
+/* HEADER- Logo, brandnavn, menu og kurv */
+
+/* Header: sticky øverst med sløret baggrund */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(20px);
+  mask-image: linear-gradient(to bottom, var(--color-black) 80%, transparent);
+}
 
 /* Fjerner standard link-styling fra links i headeren */
 header a {
-  color: #000000;
+  color: var(--color-stone-950);
   text-decoration: none;
 }
 
