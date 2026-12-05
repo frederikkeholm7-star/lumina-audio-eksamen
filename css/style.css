@@ -869,24 +869,22 @@ header > nav {
   width: 20px;
   height: 20px;
 }
-/* ========================================
-   FOOTER
-   Sidens afsluttende sektion med logo, sociale medier og navigation
-   ======================================== */
+
+/* FOOTER - Logo, sociale medier og links */
 
 /* Opbygger footeren i tre områder og placerer dem vandret med afstand imellem */
 footer {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  padding: 64px 120px;
-  background-color: #685d54;
-  color: #fff;
+  padding: 48px 120px 36px;
+  background-color: var(--color-stone-700);
+  color: var(--color-white);
 }
 
 /* Gør alle links i footeren hvide og fjerner standard-understregningen */
 footer a {
-  color: #fff;
+  color: var(--color-white);
   text-decoration: none;
 }
 
@@ -900,15 +898,15 @@ footer a {
 /* Styrer størrelsen på det hvide LUMINA-logo */
 .footer-brand img {
   display: block;
-  width: 48px;
-  height: 48px;
+  width: 42px;
+  height: 42px;
   object-fit: contain;
 }
 
 /* Styling af LUMINA Audio-navnet ved logoet */
 .footer-brand span {
   font-family: "MuseoModerno", sans-serif;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 26px;
   letter-spacing: 3px;
@@ -917,11 +915,7 @@ footer a {
 /* Styling af copyright-teksten under logoet */
 .footer-brand > p {
   margin: 20px 0 0;
-  font-family: "Manrope", sans-serif;
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 20px;
-  opacity: 0.7;
+  color: var(--color-stone-100);
 }
 
 /* Placerer ikonerne til sociale medier ved siden af hinanden */
@@ -934,8 +928,8 @@ footer a {
 /* Styrer størrelsen på ikonerne til sociale medier */
 .footer-socials img {
   display: block;
-  width: 32px;
-  height: 32px;
+  width: 42px;
+  height: 42px;
   object-fit: contain;
 }
 
@@ -945,23 +939,11 @@ footer a {
   padding: 0;
   list-style: none;
   display: flex;
-  gap: 12px;
-}
-
-/* Styling af navigationslinks i footeren */
-.footer-links a {
-  font-family: "Manrope", sans-serif;
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 22px;
+  gap: var(--space-32);
 }
 
 /* Styling af Privacy og Terms nederst i footerens navigation */
 .footer-links > p {
   margin: 24px 0 0;
-  font-family: "Manrope", sans-serif;
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 20px;
-  opacity: 0.7;
+  color: var(--color-stone-100);
 }
