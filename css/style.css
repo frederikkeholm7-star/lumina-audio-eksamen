@@ -858,7 +858,7 @@ header > nav {
   height: 40px;
   border-radius: 20px;
   background: var(--glas-fill);
-  border: var(--glas-stroke);
+  border: 1px solid var(--glas-stroke);
   backdrop-filter: var(--glas-blur);
   box-shadow: var(--glas-shadow);
   cursor: pointer;
