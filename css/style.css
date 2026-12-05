@@ -92,10 +92,12 @@ body {
   background-color: var(--color-stone-100);
   color: var(--color-stone-950);
   font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 28px;
 }
 
 /*  Sektionen stopper under headeren, når man klikker i menuen */
-section [id] {
+section[id] {
   scroll-margin-top: 96px;
 }
 
