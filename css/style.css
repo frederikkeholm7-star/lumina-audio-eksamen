@@ -338,10 +338,12 @@ header > nav {
 /* Størrelse og skalering af produktbilledet */
 .hero-product-area img {
   display: block;
-  width: 100%;
-  max-width: 616px;
-  height: auto;
-
+  width: 470px;
+  height: 500px;
+  object-fit: contain;
+  filter: drop-shadow(6px 6px 19px rgba(0, 0, 0, 0.1))
+    drop-shadow(25px 25px 35px rgba(0, 0, 0, 0.09))
+    drop-shadow(57px 56px 48px rgba(0, 0, 0, 0.05));
   position: relative;
   z-index: 1;
 }
@@ -362,14 +364,11 @@ header > nav {
 
 /* Styling af "Order now"-knappen */
 .hero-button {
-  padding: 16px 28px;
-
-  border: none;
-  border-radius: 30px;
-
-  background-color: #1f1d1a;
-  color: #ffffff;
-
+  padding: 10px var(--space-40);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 100px;
+  background: linear-gradient(var(--color-stone-800), var(--color-stone-950));
+  color: var(--color-white);
   cursor: pointer;
 }
 
