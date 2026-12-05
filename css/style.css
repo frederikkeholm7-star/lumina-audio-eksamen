@@ -302,7 +302,6 @@ header > nav {
 
 /* Området til produktbilledet i højre side */
 .hero-product-area {
-  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -313,14 +312,26 @@ header > nav {
 .hero-product-area::before {
   content: "";
   position: absolute;
+  width: 760px;
+  height: 470px;
 
-  width: 650px;
-  height: 420px;
-
-  background: rgba(214, 159, 172, 0.65);
-  filter: blur(80px);
+  background: var(--color-fuchsia-300);
+  opacity: 0.25;
+  filter: blur(62px);
   border-radius: 50%;
+  z-index: 0;
+}
 
+/* Kernen i lyset: mindre og stærkere */
+.hero-product-area::after {
+  content: "";
+  position: absolute;
+  width: 543px;
+  height: 290px;
+  background: var(--color-fuchsia-200);
+  opacity: 0.34;
+  filter: blur(35px);
+  border-radius: 50%;
   z-index: 0;
 }
 
