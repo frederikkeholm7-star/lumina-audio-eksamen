@@ -292,6 +292,13 @@ header > nav {
   gap: var(--space-32);
 }
 
+/* Købsrække: pris og Order Now ved siden af hinanden */
+.purchase-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-20);
+}
+
 /* Produktkolonne: eyebrow over billede og farvevælger */
 .hero-product {
   flex: 1;
