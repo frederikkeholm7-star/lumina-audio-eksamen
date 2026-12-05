@@ -3,27 +3,39 @@
 
 :root {
   /*Farver*/
+  /* Neutrale farver: baggrund, tekst og linjer */
   --color-white: #ffffff;
   --color-black: #000000;
-
   --color-stone-100: #edebe8;
   --color-stone-500: #8c8177;
   --color-stone-700: #685d54;
   --color-stone-800: #4a423c;
   --color-stone-950: #1f1b18;
-
-  --color-grey-50: #fafafa;
   --color-grey-200: #eeeeee;
   --color-grey-600: #757575;
 
+  /* Produktfarver: højttalerens fire farver */
+  --color-purple-300: #d9cadd; /* Lavender Mist */
+  --color-green-300: #c8cec0; /* Sage Green */
+  --color-rose-300: #e0c1c8; /* Dusty Rose */
+  --color-grey-50: #fafafa; /* Moonlight White */
+
+  /* Flader og glød */
   --color-purple-200: #eae2ed;
-  --color-purple-300: #d9cadd;
-  --color-green-300: #c8cec0;
-  --color-rose-300: #e0c1c8;
   --color-fuchsia-200: #f5c8dc;
   --color-fuchsia-300: #ef9abc;
 
+  /* Glas: Glas/Fill, Glas/Stroke og Glas/Effeks fra Figma */
+  --glas-fill: linear-gradient(
+    rgba(255, 255, 255, 0.33),
+    rgba(255, 255, 255, 0.165)
+  );
   --glas-stroke: rgba(255, 255, 255, 0.9);
+  --glas-blur: blur(7px);
+  --glas-shadow:
+    0 8px 20px rgba(33, 33, 33, 0.09),
+    inset 0 1px 2px rgba(255, 255, 255, 0.85),
+    inset 0 -1px 3px rgba(33, 33, 33, 0.06);
 
   /* Afstande */
   --space-0: 0px;
