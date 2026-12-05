@@ -591,6 +591,13 @@ header > nav {
   display: inline;
 }
 
+/* Ikonerække: like, kommentar, del og gem */
+.post-actions {
+  display: flex;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-8) var(--space-4);
+}
+
 /* Grundstyling af begge navigationspile */
 .carousel-arrow {
   position: absolute;
