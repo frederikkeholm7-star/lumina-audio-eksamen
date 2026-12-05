@@ -309,6 +309,7 @@ header > nav {
 
 /* Området til produktbilledet i højre side */
 .hero-product-area {
+  gap: var(--space-16);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -397,7 +398,7 @@ header > nav {
   width: 1px;
   height: 1px;
   overflow: hidden;
-  clip-path: insert(50%);
+  clip-path: inset(50%);
   white-space: nowrap;
 }
 
@@ -504,6 +505,7 @@ header > nav {
 /* Opslag: hvidt kort, nedtonet når det ikke er i midten */
 .instagram-post {
   flex: 0 0 260px;
+  height: 448px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -612,13 +614,13 @@ header > nav {
 }
 
 /* Gem ikon:  helt til højre */
-.post-action img:last-child {
+.post-actions img:last-child {
   margin-left: auto;
 }
 
 /* Likes og billedtekst: lille tekst med luft i siderne */
 .post-likes,
-.post-actions {
+.post-caption {
   font-size: 14px;
   line-height: 20px;
   padding: 0 var(--space-8);
