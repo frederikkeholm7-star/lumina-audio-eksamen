@@ -815,8 +815,8 @@ header > nav {
   display: flex;
   align-items: center;
   gap: 20px;
-  background: #eae2ed;
-  padding: 40px 50px;
+  background: var(--color-purple-200);
+  padding: 4px 120px 44px;
 }
 
 .review-cards-container {
@@ -824,34 +824,51 @@ header > nav {
   flex-direction: row;
   gap: 20px;
   width: 100%;
-  background: #eae2ed;
-  padding: 40px 50px;
 }
 
 .review-card {
-  width: 33%;
-  padding: 30px;
-  background: #f5f3f2;
-  border-radius: 30px;
-  border: 1px solid white;
-  box-shadow: 0 10px 25px rgba(60, 50, 60, 0.12);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 26px 28px 24px;
+  background: var(--color-white);
+  border-radius: 28px;
+  border: 1px solid var(--color-grey-200);
+  box-shadow:
+    0 4px 16px rgba(0, 0, 0, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
 .review-stars {
-  background: #f5f3f2;
-  color: #685d54;
+  color: var(--color-stone-700);
 }
 
 .review-author {
-  background: #f5f3f2;
-  color: #685d54;
+  color: var(--color-stone-700);
 }
 
-.review-text {
-  background: #f5f3f2;
-  color: #685d54;
+/* Pile: runde glasknapper */
+.review-arrow {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background: var(--glas-fill);
+  border: var(--glas-stroke);
+  backdrop-filter: var(--glas-blur);
+  box-shadow: var(--glas-shadow);
+  cursor: pointer;
 }
 
+/* Pile: ikonets størrelse */
+.review-arrow img {
+  width: 20px;
+  height: 20px;
+}
 /* ========================================
    FOOTER
    Sidens afsluttende sektion med logo, sociale medier og navigation
