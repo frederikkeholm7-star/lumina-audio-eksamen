@@ -212,12 +212,10 @@ header a {
 
 /* Placerer brand og navigation på hver sin side af headeren */
 header > nav {
-  height: 100%;
   padding: 24px 120px;
-
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: var(--space-12);
 }
 
 /* Samler logo og LUMINA Audio-navnet på én række */
@@ -225,22 +223,20 @@ header > nav {
   display: flex;
   align-items: center;
   gap: 14px;
+  margin-right: auto;
 }
 
 /* Selve LUMINA-logoet i headeren */
 .brand img {
   width: 48px;
   height: 48px;
-  object-fit: cover;
   border-radius: 12px;
-
-  box-shadow: 0 4px 10px rgba(46, 38, 33, 0.13);
 }
 
 /* Teksten "LUMINA Audio" ved siden af logoet */
 .brand span {
   font-family: "MuseoModerno", sans-serif;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 26px;
   letter-spacing: 3px;
