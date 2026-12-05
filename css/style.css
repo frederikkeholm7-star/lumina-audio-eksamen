@@ -769,53 +769,37 @@ header > nav {
   height: auto;
 }
 
-/* ========================================
-   REVIEWS SEKTION
-   Trustpilot-score og samlet anmeldelsesoversigt
-   ======================================== */
+/* REVIEWS - Overskrift, Trustpilot-logo og score */
 
 /* Styrer afstand og baggrundsfarve for hele reviews-sektionen */
 .reviews {
-  padding: 48px 120px 0px;
-  background-color: #eae2ed;
+  padding: 46px 120px 12px;
+  background-color: var(--color-purple-200);
 }
-/* Samler overskrift, Trustpilot-logo og score lodret og centrerer dem */
+
+/* Samler overskrift, Trustpilot-logo og score på én række i en glasboks */
 .reviews-summary {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-
-  padding: 32px 40px;
+  gap: var(--space-24);
+  padding: 20px 30px;
   border-radius: 30px;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  background: rgba(255, 255, 255, 0.18);
-
-  box-shadow:
-    0 -1px 5px rgba(46, 38, 33, 0.05) inset,
-    0 1px 2px rgba(255, 255, 255, 0.62) inset,
-    0 14px 34px rgba(38, 33, 28, 0.1);
-
-  backdrop-filter: blur(15px);
+  border: 1px solid var(--glas-stroke);
+  background: var(--glas-fill);
+  box-shadow: var(--glas-shadow);
+  backdrop-filter: var(--glas-blur);
 }
 
 /* Styling af overskriften "Loved out loud." */
 .reviews-summary h2 {
   margin: 0;
-  font-family: "MuseoModerno", sans-serif;
-  font-size: 48px;
-  font-weight: 700;
-  line-height: 56px;
 }
 
 /* Styling af teksten med Trustpilot-score og antal anmeldelser */
 .reviews-summary p {
   margin: 0;
-
-  font-family: "Manrope", sans-serif;
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 20px;
 }
 
 /* Sørger for at Trustpilot-logo skalerer uden at blive forvrænget */
@@ -825,9 +809,7 @@ header > nav {
   height: auto;
 }
 
-/* ========================================
-   REVIEW CARDS
-   ======================================== */
+/* REVIEW CARDS - Tre anmeldelser med pile */
 
 .review-cards {
   display: flex;
