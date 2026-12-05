@@ -164,7 +164,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(10px);
   mask-image: linear-gradient(to bottom, var(--color-black) 80%, transparent);
 }
 
@@ -274,42 +274,25 @@ header > nav {
 .hero {
   display: flex;
   align-items: center;
-
   padding: 80px 120px;
   gap: 64px;
+  background-color: var(--color-stone-100);
+}
 
-  background-color: #edebe8;
+/* Fjerner standard link-styling fra links i hero */
+.hero a {
+  color: var(--color-white);
+  text-decoration: none;
 }
 
 /* Samler overskrift, brødtekst og knap i venstre side */
 .hero-text {
   width: 480px;
   flex-shrink: 0;
-
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 24px;
-}
-
-/* Hero-sektionens store hovedoverskrift */
-.hero-text h1 {
-  margin: 0;
-
-  font-family: "MuseoModerno", sans-serif;
-  font-size: 72px;
-  font-weight: 700;
-  line-height: 80px;
-}
-
-/* Brødteksten under hero-overskriften */
-.hero-text > p {
-  margin: 0;
-
-  font-family: "Lora", serif;
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 32px;
 }
 
 /* Området til produktbilledet i højre side */
@@ -347,6 +330,20 @@ header > nav {
   z-index: 1;
 }
 
+/* Color selector */
+.color-selector {
+  display: flex;
+  padding: var(--space-8);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-8);
+  border-radius: var(--space-20, 20px);
+  border: 1px solid var(--glas-stroke);
+  box-shadow: 0 -1px 3px 0 var(--glas-shadow);
+  backdrop-filter: var(--glas-blur);
+}
+
 /* Styling af "Order now"-knappen */
 .hero-button {
   padding: 16px 28px;
@@ -356,11 +353,6 @@ header > nav {
 
   background-color: #1f1d1a;
   color: #ffffff;
-
-  font-family: "Manrope", sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 24px;
 
   cursor: pointer;
 }
