@@ -507,13 +507,48 @@ header > nav {
   scroll-snap-align: center;
 }
 
-/* Størrelse og beskæring af billederne i kortene */
-.carousel-cards > div img {
+/* Opslaget i midten: større, helt synligt og med skygge */
+.instagram-post.active {
+  opacity: 1;
+  transform: scale(1.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+/* Opslagets top: profilbillede, brugernavn og menu */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-8);
+}
+/* Profilbillede: lille og rundt */
+.post-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/* Brugernavn: fed tekst i toppen og i billedteksten */
+.post-username {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+/* Menu-ikon: helt til højre */
+.post-more {
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+}
+/* Billedfelt: ramme om billede og shop-knap */
+.post-media {
+  position: relative;
+}
+
+/* Billede: fylder feltet og beskæres */
+.post-image {
   display: block;
-
   width: 100%;
-  height: 520px;
-
+  height: 280px;
   object-fit: cover;
 }
 
