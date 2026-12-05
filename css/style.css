@@ -230,7 +230,6 @@ header > nav {
 .brand img {
   width: 48px;
   height: 48px;
-  border-radius: 12px;
 }
 
 /* Teksten "LUMINA Audio" ved siden af logoet */
@@ -240,6 +239,30 @@ header > nav {
   font-weight: 700;
   line-height: 26px;
   letter-spacing: 3px;
+}
+
+/* Kurv: rund glasknap */
+.cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 100px;
+  background: var(--glas-fill);
+  border: 1px solid var(--glas-stroke);
+  backdrop-filter: var(--glas-blur);
+  box-shadow: var(--glas-shadow);
+}
+/* Kurv: hover og tastaturfokus */
+.cart-button:hover,
+.cart-button:focus-visible {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Kurv: trykket */
+.cart-button:active {
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
 /* ========================================
