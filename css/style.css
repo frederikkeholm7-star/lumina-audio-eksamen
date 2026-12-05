@@ -120,8 +120,9 @@ h2 {
   line-height: 48px;
 }
 
-/* Body Large: introteksten i hero */
-.hero-text h1 + p {
+/* Body Large: introtekst og pris i hero */
+.hero-text h1 + p,
+.price {
   font-size: 20px;
   line-height: 32px;
 }
@@ -265,18 +266,14 @@ header > nav {
   background-color: rgba(255, 255, 255, 0.2);
 }
 
-/* ========================================
-   HERO SEKTION
-   Intro-tekst, produktbillede og bestillingsknap
-   ======================================== */
+/* HERO - Tekst, pris, knap og produkt */
 
 /* Placerer hero-teksten og produktområdet ved siden af hinanden */
 .hero {
   display: flex;
   align-items: center;
   padding: 80px 120px;
-  gap: 64px;
-  background-color: var(--color-stone-100);
+  gap: var(--space-64);
 }
 
 /* Fjerner standard link-styling fra links i hero */
@@ -292,7 +289,15 @@ header > nav {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 24px;
+  gap: var(--space-32);
+}
+
+/* Produktkolonne: eyebrow over billede og farvevælger */
+.hero-product {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* Området til produktbilledet i højre side */
