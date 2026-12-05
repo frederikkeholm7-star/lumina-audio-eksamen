@@ -661,29 +661,27 @@ header > nav {
   background-color: var(--color-stone-950);
 }
 
-/* ========================================
-   SOCIAL CONNECT
-   App-sektion med telefonbillede, tekst og download-knapper
-   ======================================== */
+/* SOCIAL CONNECT - App, tekst og download-knapper */
 
 .social-connect {
   display: flex;
   flex-direction: row;
   align-items: center;
-  border-radius: 30px;
-  border: 1px solid rgba(200, 206, 192, 0.42);
-  background: #c8cec0;
+  gap: var(--space-64);
+  margin: var(--space-64) 120px;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  background: rgba(200, 206, 192, 0.42);
   box-shadow:
     0 -1px 5px 0 rgba(46, 38, 33, 0.05) inset,
     0 1px 2px 0 rgba(255, 255, 255, 0.62) inset,
     0 14px 34px 0 rgba(38, 33, 28, 0.1);
   backdrop-filter: blur(15px);
-  padding-top: 20px;
-  padding-bottom: 20px;
+  padding: var(--space-40) 56px;
 }
 
 .social-connect-image {
-  width: 50%;
+  flex: 1;
 }
 
 .social-connect-image img {
@@ -692,69 +690,37 @@ header > nav {
 }
 
 .social-connect-content {
-  width: 50%;
-  padding: 40px;
+  flex: 1;
+  padding: 0 10px;
 }
 
 .app-downloads {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  gap: var(--space-12);
 }
 
 .app-downloads img {
   display: block;
-  height: 48px;
+  height: 52px;
   width: auto;
-}
-
-.app-downloads img:first-child {
-  height: 60px;
-}
-.section-label {
-  width: 100%;
-  padding: 20px;
-  font-family: "Times New Roman", Times, serif;
-}
-
-.section-label {
-  margin: 0;
-  padding: 0;
-
-  font-family: "Manrope", sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 20px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
 }
 
 .social-connect-content h2 {
   margin: 24px 0;
-
-  font-family: "MuseoModerno", sans-serif;
-  font-size: 48px;
-  font-weight: 700;
-  line-height: 56px;
 }
 
 .social-connect-content > p:not(.section-label) {
   margin: 0 0 24px;
-
-  font-family: "Lora", serif;
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 30px;
-
   max-width: 520px;
 }
 
-/*Product Details*/
+/* THE DETAILS MATTER - Specifikationer og produktbillede */
 
 .product-details {
   padding: 96px 120px;
-  background-color: #edebe8;
 }
 
 .product-details > h2 {
