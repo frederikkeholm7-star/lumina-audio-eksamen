@@ -724,12 +724,7 @@ header > nav {
 }
 
 .product-details > h2 {
-  margin: 0 0 48px 0;
-
-  font-family: "MuseoModerno", sans-serif;
-  font-size: 48px;
-  font-weight: 700;
-  line-height: 56px;
+  margin: 0 0 28px 0;
 }
 
 .product-details-content {
@@ -745,35 +740,26 @@ header > nav {
 
 .product-specs {
   margin: 0;
-
   display: flex;
   flex-direction: column;
+  padding: 10px var(--space-24);
+  border-radius: 28px;
+  background: var(--glas-fill);
+  border: 1px solid var(--glas-stroke);
+  backdrop-filter: var(--glas-blur);
+  box-shadow: var(--glas-shadow);
 }
 
 .product-specs > div {
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   padding: 20px 0;
-  border-bottom: 1px solid rgba(31, 29, 26, 0.2);
-}
-
-.product-specs dt {
-  font-family: "Manrope", sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 24px;
+  border-bottom: 1px solid rgba(104, 93, 84, 0.16);
 }
 
 .product-specs dd {
   margin: 0;
-
-  font-family: "Lora", serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 24px;
-
   text-align: right;
 }
 
