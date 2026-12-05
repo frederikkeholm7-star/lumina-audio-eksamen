@@ -75,20 +75,28 @@
 
 /* GENEREL STYLING - Gælder for hele hjemmesiden */
 
-body {
-  background-color: #edebe8;
-}
-
+/* Nulstilling: afstande og boksstørrelse for alle elementer */
 * {
   box-sizing: border-box;
-}
-
-/* Fjerner browserens standardafstand rundt om siden */
-
-html,
-body {
   margin: 0;
   padding: 0;
+}
+
+/* Blød scroll, når man klikker på et menupunkt */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Grundstyling: Baggrund, tekstfarve og skrift for hele siden */
+body {
+  background-color: var(--color-stone-100);
+  color: var(--color-stone-950);
+  font-family: "Inter", sans-serif;
+}
+
+/*  Sektionen stopper under headeren, når man klikker i menuen */
+section [id] {
+  scroll-margin-top: 96px;
 }
 
 /* ========================================
