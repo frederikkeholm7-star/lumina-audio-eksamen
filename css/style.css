@@ -468,35 +468,43 @@ header > nav {
   object-fit: contain;
 }
 
-/* ========================================
-   LIFESTYLE CAROUSEL
-   Billedkort, pile og navigationsprikker
-   ======================================== */
+/* COMMUNITY - Karrusel med Instagram-opslag */
 
-/* Hele carousel-sektionen og dens afstand til resten af siden */
-
-.lifestyle-carousel {
-  position: relative;
-
-  padding: 96px 120px;
-
-  background-color: #edebe8;
-  overflow: hidden;
+/* Sektionen: centreret indhold med luft over og under */
+.community {
+  padding: 80px 0;
+  text-align: center;
 }
 
-/* Placerer de tre billedkort på én vandret række */
-.carousel-cards {
+/* Brugernavn under citatet */
+.community-tag {
+  margin-top: var(--space-8);
+  color: var(--color-stone-800);
+}
+
+/* Karrusel: opslagene på én vandret række, der kan scrolles */
+.carousel {
   display: flex;
-  align-items: stretch;
-  gap: 24px;
+  align-items: center;
+  gap: var(--space-64);
+  margin-top: 48px;
+  padding: var(--space-40) calc(50% - 130px);
+  overflow: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
 }
 
-/* Styling af hvert enkelt billedkort */
-.carousel-cards > div {
-  flex: 1;
-  position: relative;
+/* Opslag: hvidt kort, nedtonet når det ikke er i midten */
+.instagram-post {
+  flex: 0 0 260px;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
-  border-radius: 24px;
+  border-radius: 12px;
+  background-color: var(--color-white);
+  opacity: 0.6;
+  text-align: left;
+  scroll-snap-align: center;
 }
 
 /* Størrelse og beskæring af billederne i kortene */
