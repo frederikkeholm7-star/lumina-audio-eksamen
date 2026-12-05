@@ -101,6 +101,61 @@ section[id] {
   scroll-margin-top: 96px;
 }
 
+/* TEKSTSTYLES - De 7 tekststyles fra Figma */
+/* Body: står på body under grundstyling */
+
+/* Display: overskriften i hero */
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 80px;
+}
+
+/* Heading: overskrifter i sektionerne */
+h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 48px;
+}
+
+/* Body Large: introteksten i hero */
+.hero-text h1 + p {
+  font-size: 20px;
+  line-height: 32px;
+}
+
+/* Label: menupunkter, Order Now, stjerner og footer-menu */
+.header-nav a,
+.hero-button,
+.review-stars,
+.footer-links nav a {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 1px;
+}
+
+/* Small: brugernavn, antal anmeldelser, forfatter og footer-tekst */
+.community-tag,
+.reviews-summary p,
+.review-author,
+footer p {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* Eyebrow: små overskrifter over produkt og sektion */
+.eyebrow,
+.section-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--color-stone-700);
+}
 /* ========================================
    HEADER
    Logo, brandnavn og navigation
