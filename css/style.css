@@ -662,10 +662,7 @@ header > nav {
 .post-caption {
   margin-top: var(--space-4);
   margin-bottom: var(--space-8);
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
+  max-height: 40px;
   overflow: hidden;
 }
 
@@ -912,7 +909,7 @@ header > nav {
 /* Pile: tastaturfokus vises med en ring */
 .review-arrow:focus-visible {
   outline: 2px solid var(--color-stone-950);
-  outline-offset: 2 px;
+  outline-offset: 2px;
 }
 
 /* Pile: trykket */
