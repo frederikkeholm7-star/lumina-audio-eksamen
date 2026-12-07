@@ -35,7 +35,7 @@ const speaker = {
   ],
 };
 
-// Funktionen skifter hero-image //
+// Funktionen skifter hero-image til den valgte farve //
 function changeColor(colorId) {
   for (const color of speaker.colors) {
     if (color.id === colorId) {
@@ -43,3 +43,8 @@ function changeColor(colorId) {
     }
   }
 }
+
+// Lytter efter farvevalg og sender den valgte knaps value til funktionen //
+colorSelector.addEventListener("change", function (event) {
+  changeColor(event.target.value);
+});
