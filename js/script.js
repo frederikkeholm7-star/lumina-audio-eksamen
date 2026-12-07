@@ -52,5 +52,41 @@ colorSelector.addEventListener("change", function (event) {
 
 // Henter karrusellen, opslagene, og prikkerne i HTML //
 const carousel = document.getElementById("carousel");
-const instagramPost = document.getElementById("instagram-post");
-const dots = document.getElementById("carousel-dot");
+
+const instagramPost = document.querySelectorAll(".instagram-post");
+const dots = document.querySelectorAll(".carousel-dot");
+
+function showPost(index) {
+  for (const post of instagramPost) {
+    post.classList.remove("active");
+  }
+  for (const dot of dots) {
+    dot.removeAttribute("aria-current");
+  }
+  instagramPost[index].classList.add("active");
+  dots[index].setAttribute("aria-current", "true");
+}
+
+// Afstand mellem to opslag. kortets bredde (260px) + gap (64px) fra CSS //
+const postDistance = 260 + 64;
+
+// Scroller karrusellen hen til opslaget med det valgte nummer //
+function scrollToPost(index) {
+  carousel.scrollTo({ left: index * postDistance, behavior: "smooth" });
+}
+
+// Klik på en prik eller et opslag, scroller til det opslag //
+for (let i = 0; i < dots.length; i++) {
+  dots[i].addEventListener("click", function () {
+    scrollToPost(i);
+  });
+  instagramPost[i].addEventListener("click", function () {
+    scrollToPost(i);
+  });
+}
+
+// Når karrusellen scrolles, bliver opslaget i midten aktivt //
+carousel.addEventListener("scroll", function () {
+  const index = Math.round(carousel.scrollLeft / postDistance);
+  showPost(index);
+});
