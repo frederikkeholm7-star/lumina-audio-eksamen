@@ -1,1 +1,36 @@
 "use strict";
+// Henter hero-billedet og farvevælgeren fra HTML //
+const heroImage = document.getElementById("hero-image");
+const colorSelector = document.getElementById("color-selector");
+
+// Objekt med højtalerens egenskaber//
+const speaker = {
+  name: "Lumina One",
+  price: 1499,
+  colors: [
+    {
+      id: "dusty-rose",
+      name: "Dusty Rose",
+      hex: "#e0c1c8",
+      image: "assets/image/product-images/speaker-pink-front.png",
+    },
+    {
+      id: "sage-green",
+      name: "Sage Green",
+      hex: "#c8cec0",
+      image: "assets/image/product-images/speaker-green-front.png",
+    },
+    {
+      id: "lavender-mist",
+      name: "Lavender Mist",
+      hex: "#d9cadd",
+      image: "assets/image/product-images/speaker-purple-front.png",
+    },
+    {
+      id: "moonlight-white",
+      name: "Moonlight White",
+      hex: "#FAFAFA",
+      image: "assets/image/product-images/speaker-white-front.png",
+    },
+  ],
+};
