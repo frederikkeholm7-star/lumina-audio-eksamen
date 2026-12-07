@@ -309,6 +309,8 @@ header > nav {
 
 /* Området til produktbilledet i højre side */
 .hero-product-area {
+  --glow-color: var(var(--color-fuchsia-300));
+  --glow-core-color: var(var(--color-fuchsia-200));
   gap: var(--space-16);
   display: flex;
   align-items: center;
@@ -323,7 +325,7 @@ header > nav {
   width: 760px;
   height: 470px;
 
-  background: var(--color-fuchsia-300);
+  background: var(--glow-color);
   opacity: 0.25;
   filter: blur(62px);
   border-radius: 50%;
@@ -336,7 +338,7 @@ header > nav {
   position: absolute;
   width: 543px;
   height: 290px;
-  background: var(--color-fuchsia-200);
+  background: var(--glow-core-color);
   opacity: 0.34;
   filter: blur(35px);
   border-radius: 50%;
