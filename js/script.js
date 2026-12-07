@@ -40,6 +40,7 @@ function changeColor(colorId) {
   for (const color of speaker.colors) {
     if (color.id === colorId) {
       heroImage.src = color.image;
+      heroImage.alt = "LUMINA Audio speaker in " + color.name;
     }
   }
 }
