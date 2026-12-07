@@ -49,3 +49,8 @@ function changeColor(colorId) {
 colorSelector.addEventListener("change", function (event) {
   changeColor(event.target.value);
 });
+
+// Henter karrusellen, opslagene, og prikkerne i HTML //
+const carousel = document.getElementById("carousel");
+const instagramPost = document.getElementById("instagram-post");
+const dots = document.getElementById("carousel-dot");
