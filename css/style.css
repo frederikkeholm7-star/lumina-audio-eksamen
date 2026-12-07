@@ -309,8 +309,8 @@ header > nav {
 
 /* Området til produktbilledet i højre side */
 .hero-product-area {
-  --glow-color: var(var(--color-fuchsia-300));
-  --glow-core-color: var(var(--color-fuchsia-200));
+  --glow-color: var(--color-fuchsia-300);
+  --glow-core-color: var(--color-fuchsia-200);
   gap: var(--space-16);
   display: flex;
   align-items: center;
