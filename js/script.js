@@ -2,6 +2,7 @@
 // Henter hero-billedet og farvevælgeren fra HTML //
 const heroImage = document.getElementById("hero-image");
 const colorSelector = document.getElementById("color-selector");
+const heroProductArea = document.getElementById("hero-product-area");
 
 // Objekt med højtalerens egenskaber//
 const speaker = {
@@ -13,6 +14,8 @@ const speaker = {
       name: "Dusty Rose",
       hex: "#e0c1c8",
       image: "assets/images/product-images/speaker-pink-front.png",
+      glow: "#ef9abc",
+      glowCore: "#f5c8dc",
     },
     {
       id: "sage-green",
