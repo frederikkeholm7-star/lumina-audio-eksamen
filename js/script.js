@@ -22,8 +22,8 @@ const speaker = {
       name: "Sage Green",
       hex: "#c8cec0",
       image: "assets/images/product-images/speaker-green-front.png",
-      glow: "#a5ae98",
-      glowCore: "#c8cec0",
+      glow: "#737F65",
+      glowCore: "#737F65",
     },
     {
       id: "lavender-mist",
@@ -51,7 +51,7 @@ function changeColor(colorId) {
       heroImage.src = color.image;
       heroImage.alt = "LUMINA Audio speaker in " + color.name;
       heroProductArea.style.setProperty("--glow-color", color.glow);
-      heroProductArea.styles.setProperty("--glow-core-color", color.glowCore);
+      heroProductArea.style.setProperty("--glow-core-color", color.glowCore);
     }
   }
 }
