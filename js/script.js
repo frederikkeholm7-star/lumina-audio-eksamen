@@ -101,3 +101,7 @@ carousel.addEventListener("scroll", function () {
   const index = Math.round(carousel.scrollLeft / postDistance);
   showPost(index);
 });
+
+// Starter karrusellen på billedet i midten //
+carousel.scrollLeft = 2 * postDistance;
+showPost(2);
