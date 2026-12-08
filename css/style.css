@@ -607,7 +607,11 @@ header > nav {
   gap: var(--space-4);
   padding: var(--space-4);
   border-radius: 100px;
-  background: var(--glas-fill);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(255, 255, 255, 0.75) 100%
+  );
   border: 1px solid var(--glas-stroke);
   backdrop-filter: var(--glas-blur);
   box-shadow: var(--glas-shadow);
