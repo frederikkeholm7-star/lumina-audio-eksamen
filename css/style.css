@@ -307,6 +307,13 @@ header > nav {
   align-items: center;
 }
 
+/* Trækker eyebrow ned mod højtaleren som i Figma */
+.hero-product .eyebrow {
+  position: relative;
+  z-index: 1;
+  top: 99px;
+}
+
 /* Området til produktbilledet i højre side */
 .hero-product-area {
   --glow-color: var(--color-fuchsia-300);
